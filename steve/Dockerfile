@@ -11,7 +11,7 @@ ARG STEVE_VERSION="3.15.0"
 RUN apk add --no-cache \
     openjdk25-jre-headless=25.0.5.1_p2-r1 \
     maven=3.10.1-r0 \
-    xmlstarlet=1.6.1-r2 \
+    xmlstarlet=1.7.0-r0 \
     mariadb-client=11.8.10-r0 \
     nginx=1.30.8-r4 \
     && apk add --no-cache --virtual .build-dependencies \
