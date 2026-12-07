@@ -9,7 +9,7 @@ ARG STEVE_VERSION="3.15.0"
 
 # Setup base
 RUN apk add --no-cache \
-    openjdk25-jre-headless=25.0.5.1_p2-r0 \
+    openjdk25-jre-headless=25.0.5.1_p2-r1 \
     maven=3.9.16-r0 \
     xmlstarlet=1.6.1-r2 \
     mariadb-client=11.8.10-r0 \
