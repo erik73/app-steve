@@ -15,7 +15,7 @@ RUN apk add --no-cache \
     mariadb-client=11.8.10-r0 \
     nginx=1.30.8-r4 \
     && apk add --no-cache --virtual .build-dependencies \
-    git=2.54.1-r0 \
+    git=2.56.1-r0 \
     && mkdir -p /usr/src/ \
     && cd /usr/src/ \
     && git clone -b steve-${STEVE_VERSION} --depth 1 https://github.com/steve-community/steve \
