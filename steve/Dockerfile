@@ -13,7 +13,7 @@ RUN apk add --no-cache \
     maven=3.10.1-r0 \
     xmlstarlet=1.7.0-r0 \
     mariadb-client=11.8.10-r0 \
-    nginx=1.30.8-r4 \
+    nginx=1.30.9-r0 \
     && apk add --no-cache --virtual .build-dependencies \
     git=2.56.1-r0 \
     && mkdir -p /usr/src/ \
